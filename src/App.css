@@ -1,0 +1,101 @@
+/* src/App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: #fff5f7;
+  color: #333;
+}
+
+/* Контейнер для центрирования контента */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Верхняя часть с тулбаром */
+.app-header {
+  background: #f8bbd9;
+  width: 100%;
+  padding: 15px 0;
+  box-shadow: 0 2px 4px rgba(216, 27, 96, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Основная часть с таблицей */
+.app-main {
+  padding: 30px 0;
+  min-height: calc(100vh - 70px);
+}
+
+/* Секция добавления задачи */
+.add-task-section {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px 0;
+}
+
+.add-task-link {
+  color: #d81b60;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 4px;
+  transition: color 0.2s;
+}
+
+.add-task-link:hover {
+  color: #c2185b;
+}
+
+/* В App.css добавим стили для кнопки */
+.add-task-section {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px 0;
+}
+
+.add-task-button {
+  background: #d81b60;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.2s;
+  box-shadow: 0 2px 4px rgba(216, 27, 96, 0.2);
+  display: inline-block;
+}
+
+.add-task-button:hover {
+  background: #c2185b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(216, 27, 96, 0.3);
+}
+
+.add-task-button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(216, 27, 96, 0.2);
+}
+
+.empty-message {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 16px;
+  color: #888;
+  border: 1px solid #f8bbd9;
+  margin: 20px 0;
+  font-style: italic;
+}

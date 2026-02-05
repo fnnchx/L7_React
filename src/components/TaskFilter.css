@@ -1,0 +1,71 @@
+/* src/components/TaskFilter.css */
+/* Тулбар теперь растянут на всю ширину */
+
+.task-filter {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  font-size: 14px;
+  width: 100%;
+}
+
+.task-filter span {
+  color: #333;
+  cursor: pointer;
+  padding: 8px 0;
+  white-space: nowrap;
+}
+
+.task-filter span.active {
+  color: #000;
+  font-weight: 700;
+}
+
+/* Все задачи и Активные задачи - слева */
+.task-filter-left {
+  display: flex;
+  gap: 30px;
+}
+
+/* Выполненные задачи - справа */
+.task-filter-right {
+  margin-left: auto;
+}
+
+.task-filter span:hover {
+  color: #d81b60;
+}
+
+/* Декоративная линия под активным элементом */
+.task-filter span.active::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: #d81b60;
+  margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+  .task-filter {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .task-filter span {
+    font-size: 13px;
+  }
+  
+  .task-filter-left {
+    gap: 20px;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .task-filter-right {
+    margin-left: 0;
+    width: 100%;
+    text-align: center;
+  }
+}

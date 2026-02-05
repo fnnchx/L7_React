@@ -1,0 +1,44 @@
+/* src/components/TaskList.css */
+.task-list-container {
+  overflow-x: auto;
+  border: 1px solid #333;
+  background: white;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.task-table th {
+  background: #fff5f7;
+  color: #333;
+  padding: 15px 20px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid #333;
+}
+
+.task-table td {
+  padding: 14px 20px;
+  border: 1px solid #333;
+  vertical-align: middle;
+}
+
+.task-table tr:hover td {
+  background-color: #f8f9fa;
+}
+
+@media (max-width: 768px) {
+  .task-table {
+    min-width: 600px;
+  }
+  
+  .task-table th,
+  .task-table td {
+    padding: 12px 16px;
+    font-size: 13px;
+  }
+}
